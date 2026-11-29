@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "17eb24fc12c98482",
+        "id": "e476abc6b30e20da",
         "type": "tabs",
         "children": [
           {
-            "id": "67fa536eb6583c3f",
+            "id": "89ad3b4ed57ce0d5",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "logs/11/29/20261129_English_News.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "20261129_English_News"
             }
           }
         ]
@@ -197,6 +201,7 @@
   },
   "active": "1ffe33c71e69e88c",
   "lastOpenFiles": [
+    "logs/11/28/20261128_English_News.md",
     "logs/11/29/20261129_English_grammar.md",
     "logs/11/29/20261129_English_Syntax.md",
     "logs/11/29/20261129_English_News.md",
@@ -206,7 +211,6 @@
     "logs/11/27/20261127_English_News.md",
     "logs/11/28/20261128_English_Vocabulary.md",
     "logs/11/28/20261128_English_Idioms.md",
-    "logs/11/28/20261128_English_News.md",
     "logs/11/28/20261128_English_Syntax.md",
     "logs/11/28/20261128_English_grammar.md",
     "logs/11/28",
