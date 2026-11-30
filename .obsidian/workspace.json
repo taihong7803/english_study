@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "e476abc6b30e20da",
+        "id": "1d73ecd37dfc52b2",
         "type": "tabs",
         "children": [
           {
-            "id": "89ad3b4ed57ce0d5",
+            "id": "f3bb401a0b2892c9",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logs/11/29/20261129_English_News.md",
+                "file": "logs/11/30/20261130_English_News.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20261129_English_News"
+              "title": "20261130_English_News"
             }
           }
         ]
@@ -201,6 +201,7 @@
   },
   "active": "1ffe33c71e69e88c",
   "lastOpenFiles": [
+    "logs/11/29/20261129_English_News.md",
     "logs/11/30/20261130_English_grammar.md",
     "logs/11/30/20261130_English_Syntax.md",
     "logs/11/30/20261130_English_News.md",
@@ -210,7 +211,6 @@
     "logs/11/28/20261128_English_News.md",
     "logs/11/29/20261129_English_grammar.md",
     "logs/11/29/20261129_English_Syntax.md",
-    "logs/11/29/20261129_English_News.md",
     "logs/11/29/20261129_English_Idioms.md",
     "logs/11/29/20261129_English_Vocabulary.md",
     "logs/11/29",
