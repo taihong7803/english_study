@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1d73ecd37dfc52b2",
+        "id": "6b3e965e9b5cc2aa",
         "type": "tabs",
         "children": [
           {
-            "id": "f3bb401a0b2892c9",
+            "id": "a165509201f49917",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "logs/11/30/20261130_English_News.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "20261130_English_News"
+              "title": "新規タブ"
             }
           }
         ]
@@ -201,6 +197,12 @@
   },
   "active": "1ffe33c71e69e88c",
   "lastOpenFiles": [
+    "logs/12/02/20261202_English_grammar.md",
+    "logs/12/02/20261202_English_Syntax.md",
+    "logs/12/02/20261202_English_News.md",
+    "logs/12/02/20261202_English_Idioms.md",
+    "logs/12/02/20261202_English_Vocabulary.md",
+    "logs/12/02",
     "logs/12/01/20261201_English_Vocabulary.md",
     "logs/12/01/20261201_English_Idioms.md",
     "logs/12/01/20261201_English_News.md",
@@ -227,15 +229,9 @@
     "logs/11/28/20261128_English_Syntax.md",
     "logs/11/28/20261128_English_grammar.md",
     "logs/11/28",
-    "logs/11/26/20261126_English_News.md",
-    "logs/11/27/20261127_English_Vocabulary.md",
-    "logs/11/27/20261127_English_Idioms.md",
-    "logs/11/27/20261127_English_Syntax.md",
-    "logs/11/27/20261127_English_grammar.md",
     "logs/11/27",
     "logs/11/26",
     "logs/11/25",
-    "logs/11/24",
-    "logs/11/23"
+    "logs/11/24"
   ]
 }
