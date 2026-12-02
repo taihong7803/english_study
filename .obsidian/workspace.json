@@ -11,10 +11,14 @@
             "id": "a165509201f49917",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "logs/12/02/20261202_English_News.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "20261202_English_News"
             }
           }
         ]
@@ -195,8 +199,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1ffe33c71e69e88c",
+  "active": "a165509201f49917",
   "lastOpenFiles": [
+    "logs/11/30/20261130_English_News.md",
     "logs/12/02/20261202_English_grammar.md",
     "logs/12/02/20261202_English_Syntax.md",
     "logs/12/02/20261202_English_News.md",
@@ -213,7 +218,6 @@
     "logs/11/29/20261129_English_News.md",
     "logs/11/30/20261130_English_grammar.md",
     "logs/11/30/20261130_English_Syntax.md",
-    "logs/11/30/20261130_English_News.md",
     "logs/11/30/20261130_English_Idioms.md",
     "logs/11/30/20261130_English_Vocabulary.md",
     "logs/11/30",
