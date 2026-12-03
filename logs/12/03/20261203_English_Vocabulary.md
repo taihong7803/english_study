@@ -1,126 +1,143 @@
 # Daily Vocabulary Building: 2026-12-03
-
 > [Target Level]: 中学英語の復習から英検2級・準1級を目指す大人の学び直しに最適。
 
 ## 1. 【ニュース概要と引用元】
 
-**English:**
-On December 3, 2026, LY Corporation announced the winners of the "Yahoo! Search Awards 2026," which recognize figures, works, and items that saw a sharp surge in search volume compared with the previous year. Riku Miura and Ryuichi Kihara, the figure skating pair affectionately known as "Riku-Ryu," won both the overall Grand Prize and first place in the Athlete category. Their surge in attention was driven by winning Japan's first gold medal in figure skating pairs at the Milano Cortina Winter Olympics, followed by announcing their retirement from competition and their engagement later in the year. Other top winners included Ayumu Nakajima in actors, M!LK in musicians, and *Bayside Shakedown N.E.W.* in films.
+**引用元メディア名**: 毎日新聞（The Mainichi）  
+**記事のURL**: https://mainichi.jp/articles/20261029/k00/00m/020/270000c
 
-**日本語訳:**
-2026年12月3日、LINEヤフーは前年と比べて検索数が急上昇した人物や作品、商品などを表彰する「Yahoo!検索大賞2026」の受賞結果を発表した。フィギュアスケート・ペアで「りくりゅう」の愛称で親しまれる三浦璃来選手と木原龍一選手は、総合の「大賞」とアスリート部門1位の2冠を達成した。注目度が高まった背景には、ミラノ・コルティナ冬季五輪でのフィギュアスケート・ペア日本勢初となる金メダル獲得に加え、その後の現役引退発表や婚約発表といった大きな転機が続いたことがある。そのほか、俳優部門1位の中島歩さん、ミュージシャン部門1位のM!LK、映画部門1位の『踊る大捜査線 N.E.W. メトロポリスを駆け抜けろ！』などが各部門の首位に選ばれた。
+### English Summary
+Prime Minister Sanae Takaichi announced on October 29 that the Japanese government will begin gradually scaling back fuel subsidies starting in December. Under the policy, the benchmark retail price for regular gasoline—currently kept around 170 yen per liter through subsidies—is set to rise by roughly 5 yen per month toward early spring, depending on crude oil price trends. Having started in January 2022 to cushion sudden price swings, the subsidy program has accumulated roughly 9.6 trillion yen in spending, costing taxpayers over 10 billion yen per day. Amid uncertain Middle East conditions, the government aims to transition smoothly toward a more sustainable framework while avoiding committing to a firm end date for the reductions.
 
-- **引用元メディア名:** LINEヤフー株式会社 ニュース
-- **記事のURL:** https://www.lycorp.co.jp/ja/news/release/021032/
+### 日本語訳
+高市早苗首相は10月29日、ガソリンなど燃料油価格の急騰を抑える補助金について、12月から段階的に縮小すると表明した。補助金によってレギュラーガソリン1リットル当たり170円程度に抑えられている基準価格について、原油価格の動向を注視しつつ、春先に向けて毎月5円ずつ段階的に引き上げることを基本とする考えを示した。価格の激変緩和を図るため2022年1月に始まったこの補助金制度は、開始以降の支出額が累計で約9.6兆円に達し、1日当たり100億円超の税金が投入されている。中東情勢の先行きが見通せない中、政府は持続可能な制度への円滑な移行を目指す一方、縮小の終了時期については明言を避けた。
+
+---
 
 ## 2. 【今日のピックアップ単語】
 
-### ・surge（名詞・動詞 / sɜːrdʒ /）
-- **語源（Etymology）:** ラテン語の *surgere*（立ち上がる、湧き上がる、起き上がる、$sub-$「下から」＋ $regere$「導く・真っ直ぐにする」）に由来します。下から勢いよく突き上げて盛り上がるイメージから、波のうねりや検索数・人出・価格などの「急増」「急上昇」を表すようになりました。
-- **ネイティブのニュアンス:** 単なる「増加（increase）」よりも、短期間でドッと押し寄せるような勢いや波の大きさを感じさせる語です。検索データ、アクセス数、気温、感情の高まりなど、グラフや波が跳ね上がる場面でよく使われます。
-- **実戦例文:**
-  - **ビジネス:** We saw a sudden surge in user registrations right after launching the new campaign.
-  - **日常:** There was a big surge of travelers heading home at the start of the holiday season.
+### 1. subsidy（名詞 / ˈsʌb.sə.di /）
+- **語源（Etymology）**：ラテン語の *subsidium*（予備軍、援軍、支援）に由来し、*sub-*（下に・後ろに）＋ *sedere*（座る）から成り立っています。最前線に控えて「後ろから支える（座って待機し、必要なときに助ける）」というイメージから、金銭的な「補助金・助成金」という意味に広がりました。
+- **ネイティブのニュアンス**：政府や公的機関が特定の産業、農業、エネルギー、あるいは家計の負担を和らげるために出す「公的支援金」を指す、ニュースや経済記事で頻出の語です。単なる「お小遣い」や「寄付」ではなく、政策目的を持った支援という響きがあります。
+- **実戦例文**：
+  - **ビジネス**：The government decided to phase out the fuel subsidy as energy markets stabilized.（エネルギー市場の安定に伴い、政府は燃料補助金を段階的に廃止することを決定した。）
+  - **日常**：Many families rely on childcare subsidies to balance work and raising children.（共働きと子育てを両立するために、多くの家庭が保育補助金に頼っている。）
 
-### ・milestone（名詞 / ˈmaɪl.stoʊn /）
-- **語源（Etymology）:** 古英語の *mīl*（マイル）と *stān*（石）を組み合わせた複合語です。かつて道路脇に距離を示すために立てられた「マイル標石」が原義で、そこから長い旅路やプロジェクトにおける「重要な節目」「画期的な出来事」を意味するようになりました。
-- **ネイティブのニュアンス:** ただの通過点ではなく、「ここまで来たか」と振り返りたくなるような大きな達成や転換点を指すポジティブな響きがあります。キャリア、スポーツの記録、製品開発の区切りなどに自然に馴染みます。
-- **実戦例文:**
-  - **ビジネス:** Reaching one million active subscribers was a major milestone for our team this year.
-  - **日常:** Winning their first Olympic medal together became an unforgettable milestone in their partnership.
+### 2. gradual（形容詞 / ˈɡrædʒ.u.əl /）
+- **語源（Etymology）**：ラテン語の *gradus*（段階、歩み、階段）が語源です（*grade* や *graduate* と同じ仲間）。一段ずつ階段を上るように「少しずつ・段階的に」進む様子を表します。
+- **ネイティブのニュアンス**：急激な変化（*sudden* や *abrupt*）と対比される言葉で、変化のスピードが穏やかで予測しやすいことを示します。政策変更や体調の回復、気温の変化など、時間をかけて進むプロセスを冷静に描写するときによく使われます。
+- **実戦例文**：
+  - **ビジネス**：We are implementing a gradual price adjustment to minimize shock to our customers.（顧客への衝撃を最小限に抑えるため、段階的な価格調整を実施しています。）
+  - **日常**：She noticed a gradual improvement in her English listening skills after six months of practice.（6か月の練習の後、彼女は英語のリスニング力が徐々に向上していることに気づいた。）
 
-### ・retirement（名詞 / rɪˈtaɪər.mənt /）
-- **語源（Etymology）:** 動詞 *retire*（引き下がる、退く）に名詞を作る接尾辞 *-ment* がついた語です。*retire* は古フランス語の *retirer*（再び引き戻す、$re-$「後ろへ・再び」＋ *tirer*「引く」）から来ており、最前線や職務から一歩引いて静かな場へ移るニュアンスを含みます。
-- **ネイティブのニュアンス:** 定年退職だけでなく、プロスポーツ選手が現役を退く際にも定番の表現です（*announce one's retirement*「引退を発表する」）。必ずしも高齢による引退に限らず、一区切りつけて次のステージへ進む場面で使われます。
-- **実戦例文:**
-  - **ビジネス:** After thirty years with the company, she is planning her retirement for next spring.
-  - **日常:** Fans sent thousands of messages of thanks following the athlete's retirement announcement.
+### 3. sustainable（形容詞 / səˈsteɪ.nə.bəl /）
+- **語源（Etymology）**：ラテン語の *sustinere*（下から支える、持ちこたえる）に由来し、*sus-*（下から・上へ）＋ *tenere*（保つ・持つ）から成り立っています。下からしっかり支えて「長く保たせることができる」というコアがあります。
+- **ネイティブのニュアンス**：環境問題（SDGsやエコ）の文脈でよく知られますが、経済・財政・働き方・人間関係など「無理なく長続きするかどうか」を問う場面でも非常に重要です。逆に「今のやり方では破綻する・続かない」と言いたいときは *unsustainable* を使います。
+- **実戦例文**：
+  - **ビジネス**：Spending over 10 billion yen a day on temporary relief is not financially sustainable in the long run.（一時的な救済策に1日100億円以上を投じることは、長期的に財政面で持続可能ではない。）
+  - **日常**：Walking or cycling to work is a more sustainable habit than driving short distances every day.（毎日短距離を車で走るよりも、徒歩や自転車で通勤する方が長続きする習慣だ。）
+
+---
 
 ## 3. 【語彙の広がり：派生語と類義語】
 
-### ・関連する派生語（語根の活用）
-- **surge:** *resurge*（動：再び盛り上がる、再燃する）、*resurgence*（名：再燃、復活、再浮上）
-- **milestone:** *milestones*（名・複数形：数々の節目）、*milestone event*（名：画期的な出来事）
-- **retire / retirement:** *retire*（動：退職する、引退する）、*retired*（形：退職した、引退した）、*retiree*（名：退職者、年金生活者）
+### 関連する派生語（語根の活用）
+- **subsidy → subsidize（動詞：〜に補助金を出す） / subsidized（形容詞：補助金を受けた）**
+  - 例：*subsidized housing*（公的補助を受けた住宅・家賃補助付き住宅）
+- **gradual → gradually（副詞：徐々に、段階的に） / graduation（名詞：卒業、目盛り）**
+  - 例：*Prices are rising gradually.*（価格は徐々に上昇している。）
+- **sustainable → sustain（動詞：支える、維持する、耐える） / sustainability（名詞：持続可能性） / unsustainable（形容詞：持続不可能な）**
+  - 例：*corporate sustainability*（企業のサステナビリティ・持続可能性）
 
-### ・類義語（Synonyms）：ニュアンスの違いを含めて
-- **surge の類義語:**
-  - *spike*: グラフ上で鋭く尖るように急上昇するニュアンスが強く、一時的な跳ね上がりにもよく使われます。
-  - *soar*: 空高く舞い上がるような、力強く急激な上昇を視覚的に連想させます。
-- **milestone の類義語:**
-  - *turning point*: 物事の方向が変わる「転換点」に焦点があり、良い変化にも悪い変化にも使えます。
-  - *landmark*: 歴史的・時代的な「画期的出来事」という重みがあり、社会全体や分野全体の文脈で好まれます。
-- **retirement の類義語:**
-  - *withdrawal*: 競技や計画、交渉などからの「撤退・離脱」を広く指し、やや事務的・戦略的な響きがあります。
-  - *stepping down*: 役職や地位から「退く・降りる」という意味で、会長職や監督職などの交代によく使われます。
+### 類義語（Synonyms）：ニュアンスの違いを含めて
+- **subsidy の類義語**：
+  - *grant*：研究費やNPO活動など、返済不要の「助成金・交付金」に使われることが多い語。
+  - *aid*：災害支援や途上国援助など、緊急性や人道的・対外的な「援助・支援」を広く指す語。
+- **gradual の類義語**：
+  - *incremental*：少しずつ段階的に増減するニュアンスが強く、ビジネスやIT・政策の「漸増的な・段階的な」改善によく使われる語。
+  - *steady*：ペースや勢いが一定でぶれないことを強調する語。
+- **sustainable の類義語**：
+  - *viable*：計画や事業、仕組みが「実行可能な・存続できる」という意味で、現実性や採算性を重視するときに使われる語。
+  - *enduring*：時間や困難に耐えて「長く続く・永続的な」というやや文学的・重厚な響きを持つ語。
 
-### ・対義語（Antonyms）
-- **surge の対義語:** *plunge*（急落する・急降下する）、*drop*（減少する・落ち込む）、*slump*（不況・低迷）
-- **milestone の対義語:** *setback*（後退・挫折・逆戻り）、*dead end*（行き止まり）
-- **retirement の対義語:** *comeback*（カムバック・復帰）、*return*（復帰・再開）、*debut*（デビュー・初登場）
+### 対義語（Antonyms）
+- **subsidy** の直接的な対義語は単一ではありませんが、政策・経済の文脈では *tax*（税金・課税）や *surcharge*（追加料金・サーチャージ）が反対の資金の流れを表す対比語になります。
+- **gradual** ↔ *abrupt*（突然の、唐突な）、*sudden*（急激な）
+- **sustainable** ↔ *unsustainable*（持続不可能な）、*short-lived*（短命な）
+
+---
 
 ## 4. 【実践：語彙力定着演習】
 
-### ・空欄補充（ニュースの内容に基づいたもの）
-次の英文の（　）に入る最も適切な語を、今日のピックアップ単語（`surge`, `milestone`, `retirement`）から1つずつ選んでください（必要に応じて形を変えても構いません）。
+### 空欄補充（ニュースの内容に基づいたもの）
+次の文の空欄（ 1 ）〜（ 3 ）に入る最も適切な語を、上記のピックアップ単語（必要であれば形を変えて）から選びましょう。
 
-1. Search queries for the skating duo saw a dramatic (　　　) after their historic Olympic gold medal win.
-2. Capturing Japan's first gold medal in the pairs event was a huge (　　　) for the team.
-3. The pair later surprised fans by announcing their (　　　) and engagement in 2026.
+1. To ease the burden of rising fuel costs, the government introduced a temporary price（ 1 ）.
+2. Rather than ending support all at once, policymakers chose a（ 2 ）monthly increase in the benchmark price.
+3. Officials argued that a more（ 3 ）system is needed given the massive cumulative fiscal cost.
 
-**解答と解説:**
-1. **surge** — 歴史的な金メダル獲得後に検索数が劇的に「急増・急上昇」した文脈にぴったりです。
-2. **milestone** — ペア種目での日本勢初金メダルという「大きな節目・偉業」を表すのに適しています。
-3. **retirement** — 競技生活からの「引退」を指す自然なコロケーション（*announce their retirement*）です。
+**解答と解説**：
+1. **subsidy**（燃料費高騰の負担を和らげるため、政府は一時的な価格「補助金」を導入した。）
+2. **gradual**（支援を一気に終わらせるのではなく、政策決定者は基準価格の「段階的な」毎月の引き上げを選んだ。）
+3. **sustainable**（巨額の累積財政コストを踏まえ、当局はより「持続可能な」制度が必要だと主張した。）
 
-### ・単語の正しい使い方（誤用と正解の比較）
-- **誤用:** The company's monthly sales had a big **milestone** last week when traffic jumped 300%.
-  - **理由:** 数値が急に跳ね上がったこと自体を表すなら *surge* や *spike* が自然です。*milestone* は単なる数値の急増ではなく、目標達成や歴史的な節目を表す語です。
-- **正解:** The company's monthly sales saw a big **surge** last week when traffic jumped 300%.
+### 単語の正しい使い方（誤用と正解の比較）
+- **誤用**：❌ *The company gave a subsidy to her for the project.*（個人や社内プロジェクトの「手当・資金」に *subsidy* を使うと不自然。）
+- **正解**：⭕ *The company provided funding / a budget for the project.*（企業内の予算や資金なら *funding* や *budget* が自然。*subsidy* は公的機関などの制度的支援に使う。）
 
-### ・英英定義クイズ（計3問、詳細解説付き）
-**Q1.** What word matches this definition: *"A sudden and great increase in something such as demand, prices, or interest"*?
-- A) milestone
-- B) surge
-- C) retirement
+- **誤用**：❌ *He made a gradual decision to quit his job.*（決断そのものは「突然・スパッと」なされることが多く、*gradual decision* は不自然。）
+- **正解**：⭕ *He made a gradual shift toward freelance work.*（フリーランスへの「移行・変化」が徐々に進んだなら *gradual shift* が自然。）
 
-**Q2.** What word matches this definition: *"An important event in the development or history of something"*?
-- A) surge
-- B) milestone
-- C) retirement
+### 英英定義クイズ（計3問、詳細解説付き）
 
-**Q3.** What word matches this definition: *"The time when someone stops working, especially because they have reached a particular age or finished a career"*?
-- A) milestone
-- B) retirement
-- C) surge
+**Q1.** Which word matches the definition: *"money paid by a government or organization to reduce the costs of services or goods"*?
+- A. gradual
+- B. subsidy
+- C. abrupt
 
-**解説:**
-- **Q1の正解は B (surge):** 需要・価格・関心などの「突然の大きな増加」を定義しています。
-- **Q2の正解は B (milestone):** 発展や歴史における「重要な出来事・節目」を説明しています。
-- **Q3の正解は B (retirement):** 仕事やキャリアを終えて第一線から退く時期を表す語は *retirement* です。
+**Q2.** Which word matches the definition: *"happening slowly over a long period rather than all at once"*?
+- A. gradual
+- B. sustainable
+- C. viable
+
+**Q3.** Which word matches the definition: *"able to continue over a period of time without causing damage or running out of resources"*?
+- A. abrupt
+- B. sustainable
+- C. grant
+
+**解答と解説**：
+- **Q1 正解：B（subsidy）** — 「政府や機関がサービスや物品のコストを下げるために支払うお金」という定義は *subsidy* そのものです。*abrupt* は「突然の」という意味です。
+- **Q2 正解：A（gradual）** — 「一度にではなく、長い時間をかけてゆっくり起こること」は *gradual* の特徴を表しています。
+- **Q3 正解：B（sustainable）** — 「ダメージを与えたり資源を使い果たしたりすることなく、一定期間続けられる」という定義は *sustainable* の本質を示しています。*grant* は「助成金」という名詞です。
+
+---
 
 ## 5. 【AI's Insight: ニュースで磨く語彙の解像度】
 
-Annual search rankings do more than list popular names; they capture the rhythm of public attention over time. When a pair like Riku Miura and Ryuichi Kihara experiences a **surge** in searches, it rarely comes from a single moment alone. Olympic glory creates an initial peak, while a **milestone** such as a historic title cements their place in sports history. Later, news of **retirement** or personal life events invites people to look back at the full arc of a journey. Tracking how words like *surge*, *milestone*, and *retirement* appear in news reports helps learners read between the lines—not just catching facts, but understanding why a story stayed in the public spotlight.
+ニュースの表面では「毎月5円の値上げ」という数字に注目が集まりがちですが、政策の深層にあるのは **subsidy**（一時的な救済）から **sustainable**（長期的に維持可能な仕組み）へ舵を切るかという判断と、その移行を **gradual**（段階的）に進めることで家計や市場の動揺を抑えるバランス感覚です。目先の価格変動だけでなく、「なぜ今、どのようなペースで変えるのか」という設計思想に注目すると、経済ニュースの語彙がぐっと立体的になります。
 
-**Topic Question:**
-What kind of news—sports achievements, entertainment releases, or everyday trends—makes you search for more details most often, and why?
+### Topic Question
+How can governments make a **gradual** transition away from energy **subsidies** while keeping household burdens **sustainable**?
 
-**模範回答:**
-I most often search for details about major sports achievements and cultural works because seeing how people overcome challenges or create something memorable makes the story feel personal. When a familiar name reaches a big **milestone** or announces a new chapter like **retirement**, I like reading background stories to understand what happened behind the scenes.
+### 模範回答（Model Answer）
+Governments can pair a **gradual** reduction in broad fuel **subsidies** with targeted support for households most affected by higher energy costs, such as low-income families or winter heating needs. By clearly communicating the timeline in advance, both consumers and businesses can adjust their budgets in a **sustainable** way rather than facing sudden price shocks.
+
+**日本語訳**：  
+政府は、幅広い燃料**補助金**の**段階的な**縮小と、低所得世帯や冬の暖房需要などエネルギー価格上昇の影響を最も受けやすい家計への重点的な支援を組み合わせることができます。スケジュールを事前に明確に伝えることで、突然の価格ショックに直面するのではなく、消費者も企業も**持続可能な**形で家計や予算を調整できるようになります。
 
 ---
 
 ## 📺 【音声解説】
-Shorts (15秒): [準備中] - 長尺 (じっくり解説): [準備中]
+- Shorts (15秒): [準備中]
+- 長尺 (じっくり解説): [準備中]
 
 ---
 
 ## 📚 語彙学習をブーストするおすすめツール
 - **Kindle本（執筆中）**: [語源で読み解く英単語図鑑]
-- **Amazonおすすめ**: 
-    - [愛用ノイキャンイヤホン](https://amzn.to/3T8hkrl)
-    - [Comu Action Pro AI ボイスレコーダー ](https://amzn.to/3TC9OFi)
+- **Amazonおすすめ**:
+  - [愛用ノイキャンイヤホン](https://amzn.to/3T8hkrl)
+  - [Comu Action Pro AI ボイスレコーダー ](https://amzn.to/3TC9OFi)
 
 ---
 
