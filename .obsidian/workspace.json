@@ -11,10 +11,14 @@
             "id": "3882c14a905de6ae",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "logs/12/05/20261205_English_News.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "20261205_English_News"
             }
           }
         ]
@@ -195,7 +199,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1ffe33c71e69e88c",
+  "active": "3882c14a905de6ae",
   "lastOpenFiles": [
     "logs/12/05/20261205_English_Vocabulary.md",
     "logs/12/05/20261205_English_Idioms.md",
