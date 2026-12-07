@@ -11,10 +11,14 @@
             "id": "9edc3c3362f8ab35",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "logs/12/07/20261207_English_News.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "20261207_English_News"
             }
           }
         ]
@@ -195,8 +199,9 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1ffe33c71e69e88c",
+  "active": "9edc3c3362f8ab35",
   "lastOpenFiles": [
+    "logs/12/06/20261206_English_News.md",
     "logs/12/07/20261207_English_grammar.md",
     "logs/12/07/20261207_English_Syntax.md",
     "logs/12/07/20261207_English_News.md",
@@ -207,7 +212,6 @@
     "logs/12/06/20261206_English_Idioms.md",
     "logs/12/06/gemini-code-1796517672059.md",
     "logs/12/05/20261205_English_News.md",
-    "logs/12/06/20261206_English_News.md",
     "logs/12/06/20261206_English_Syntax.md",
     "logs/12/06/20261206_English_grammar.md",
     "logs/12/06",
