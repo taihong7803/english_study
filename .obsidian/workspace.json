@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "31003a4114afc726",
+        "id": "c4064354c053d38e",
         "type": "tabs",
         "children": [
           {
-            "id": "be50eceadba20610",
+            "id": "eb10faf5d4d36dc9",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -197,6 +197,12 @@
   },
   "active": "1ffe33c71e69e88c",
   "lastOpenFiles": [
+    "logs/12/12/20261212_English_Vocabulary.md",
+    "logs/12/12/20261212_English_Idioms.md",
+    "logs/12/12/20261212_English_News.md",
+    "logs/12/12/20261212_English_Syntax.md",
+    "logs/12/12/20261212_English_grammar.md",
+    "logs/12/12",
     "logs/12/11/20261211_English_grammar.md",
     "logs/12/11/20261211_English_Syntax.md",
     "logs/12/11/20261211_English_News.md",
@@ -222,16 +228,10 @@
     "logs/12/08/20261208_English_Idioms.md",
     "logs/12/08/20261208_English_Vocabulary.md",
     "logs/12/08",
-    "logs/12/06/20261206_English_News.md",
-    "logs/12/07/20261207_English_grammar.md",
-    "logs/12/07/20261207_English_Syntax.md",
-    "logs/12/07/20261207_English_Idioms.md",
-    "logs/12/07/20261207_English_Vocabulary.md",
     "logs/12/07",
     "logs/12/06",
     "logs/12/05",
     "logs/12/04",
-    "logs/12/03",
-    "logs/12/02"
+    "logs/12/03"
   ]
 }
