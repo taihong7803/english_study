@@ -199,8 +199,14 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "a094263e0dbaecb5",
+  "active": "1ffe33c71e69e88c",
   "lastOpenFiles": [
+    "logs/12/14/20261214_English_Vocabulary.md",
+    "logs/12/14/20261214_English_Idioms.md",
+    "logs/12/14/20261214_English_News.md",
+    "logs/12/14/20261214_English_Syntax.md",
+    "logs/12/14/20261214_English_grammar.md",
+    "logs/12/14",
     "logs/12/13/20261213_English_grammar.md",
     "logs/12/13/20261213_English_Syntax.md",
     "logs/12/13/20261213_English_News.md",
@@ -226,16 +232,10 @@
     "logs/12/10/20261210_English_Idioms.md",
     "logs/12/10/20261210_English_Vocabulary.md",
     "logs/12/10",
-    "logs/12/09/20261209_English_grammar.md",
-    "logs/12/09/20261209_English_Syntax.md",
-    "logs/12/09/20261209_English_News.md",
-    "logs/12/09/20261209_English_Idioms.md",
-    "logs/12/09/20261209_English_Vocabulary.md",
     "logs/12/09",
     "logs/12/08",
     "logs/12/07",
     "logs/12/06",
-    "logs/12/05",
-    "logs/12/04"
+    "logs/12/05"
   ]
 }
