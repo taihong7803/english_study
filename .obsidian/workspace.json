@@ -11,10 +11,17 @@
             "id": "9b4c07a5240753dc",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "logs/12/27/20261227_English_News.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "20261227_English_News"
             }
           }
         ]
@@ -195,7 +202,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1ffe33c71e69e88c",
+  "active": "9b4c07a5240753dc",
   "lastOpenFiles": [
     "logs/12/27/20261227_English_grammar.md",
     "logs/12/27/20261227_English_Syntax.md",
