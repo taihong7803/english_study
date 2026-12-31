@@ -11,10 +11,17 @@
             "id": "585bdad46d9af0ca",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "2026-12-31.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "2026-12-31"
             }
           }
         ]
@@ -195,8 +202,15 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1ffe33c71e69e88c",
+  "active": "585bdad46d9af0ca",
   "lastOpenFiles": [
+    "2026-12-31.md",
+    "logs/2026/12/31/20261231_English_Vocabulary.md",
+    "logs/2026/12/31/20261231_English_Idioms.md",
+    "logs/2026/12/31/20261231_English_News.md",
+    "logs/2026/12/31/20261231_English_Syntax.md",
+    "logs/2026/12/31/20261231_English_grammar.md",
+    "logs/2026/12/31",
     "logs/2026/12/30/20261230_English_Vocabulary.md",
     "logs/2026/12/30/20261230_English_Idioms.md",
     "logs/2026/12/30/20261230_English_News.md",
@@ -222,16 +236,9 @@
     "logs/2026/12/27/20261227_English_Idioms.md",
     "logs/2026/12/27/20261227_English_Vocabulary.md",
     "logs/2026/12/27",
-    "logs/2026/12/26/20261226_English_Vocabulary.md",
-    "logs/2026/12/26/20261226_English_Idioms.md",
-    "logs/2026/12/26/20261226_English_News.md",
-    "logs/2026/12/26/20261226_English_Syntax.md",
-    "logs/2026/12/26/20261226_English_grammar.md",
     "logs/2026/12/26",
-    "logs/2026/12/25/20261225_English_grammar.md",
     "logs/2026/12/25",
     "logs/2026/12/24",
-    "logs/2026/12/23",
-    "logs/2026/12/22"
+    "logs/2026/12/23"
   ]
 }
