@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "a847d9867733501e",
+        "id": "2a24894f8ca99b11",
         "type": "tabs",
         "children": [
           {
-            "id": "585bdad46d9af0ca",
+            "id": "e2b2d8e6e14ba07a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-31.md",
+                "file": "logs/2026/12/31/20261231_English_News.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "2026-12-31"
+              "title": "20261231_English_News"
             }
           }
         ]
@@ -202,7 +202,7 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "585bdad46d9af0ca",
+  "active": "e2b2d8e6e14ba07a",
   "lastOpenFiles": [
     "2026-12-31.md",
     "logs/2026/12/31/20261231_English_Vocabulary.md",
