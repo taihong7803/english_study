@@ -11,10 +11,17 @@
             "id": "15b819b8102c1c0b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "logs/2026/12/31/20261231_English_grammar.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "新規タブ"
+              "title": "20261231_English_grammar"
             }
           }
         ]
@@ -195,17 +202,17 @@
       "bases:新規ベースを作成": false
     }
   },
-  "active": "1ffe33c71e69e88c",
+  "active": "15b819b8102c1c0b",
   "lastOpenFiles": [
+    "logs/2027/01/2027-01-01/20270101_English_grammar.md",
+    "logs/2027/無題のファイル.md",
     "logs/2027/01/2027-01-01/20270101_English_Vocabulary.md",
     "logs/2027/01/2027-01-01/20270101_English_Idioms.md",
     "logs/2027/01/2027-01-01/20270101_English_News.md",
     "logs/2027/01/2027-01-01/20270101_English_Syntax.md",
-    "logs/2027/01/2027-01-01/20270101_English_grammar.md",
     "logs/2027/01/2027-01-01",
     "logs/2027/01",
     "logs/2026/12/31/20261231_English_News.md",
-    "logs/2027/無題のファイル.md",
     "logs/2027",
     "2026-12-31.md",
     "logs/2026/12/31/20261231_English_Vocabulary.md",
