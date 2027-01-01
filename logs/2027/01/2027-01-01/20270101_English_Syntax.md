@@ -88,8 +88,8 @@ Under the updated Free and Open Indo-Pacific (FOIP), / we will support countries
 
 ---
 ## 📺 【音声解説】
-- Shorts (15秒): [準備中]
-- 長尺 (じっくり解説): [準備中]
+- ショート動画 [【元日の衝撃】2027年度「食料品減税」が実現へ？過去最大予算の真実 / Japan's FY2027 Food Tax Cut?!](https://youtube.com/shorts/pxtZtmCLRpE)
+- 長尺動画 [【元日の衝撃】高市首相「積極財政」と食料品減税を宣言…金利上昇の罠を英語で即パース｜Japan's FY2027 Food Tax Cut?](https://youtu.be/54RdQyG91Pc)
 
 ---
 ## 📚 学習を加速させるおすすめツール
