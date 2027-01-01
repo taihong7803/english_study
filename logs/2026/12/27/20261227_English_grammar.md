@@ -94,8 +94,8 @@
 ---
 
 ## 📺 【音声解説】
-- Shorts (15秒): [準備中]
-- 長尺 (じっくり解説): [準備中]
+- Shorts (15秒): [【日本の現実】氷点下の早朝、震える馬に囁く外国人…競馬界が抱える限界 / Freezing Dawn: Who Saves Japan Racing?](https://youtube.com/shorts/RNkxewnFHPo)
+- 長尺 (じっくり解説): [【衝撃の現実】日本の競馬が消える？午前4時の極寒厩舎で外国人騎手が耐える知られざる日常｜The Hidden Cost Behind Japan's Racing](https://youtu.be/jvnJDy0jbWw)
 
 ---
 

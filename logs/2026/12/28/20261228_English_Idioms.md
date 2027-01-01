@@ -87,8 +87,8 @@ I would try to travel earlier if possible, and if the forecast remained severe, 
 
 ---
 ## 📺 【音声解説】
-- Shorts (15秒): [準備中]
-- 長尺 (じっくり解説): [準備中]
+- Shorts (15秒): [【警告】今すぐ運転を止めて！年末年始の帰省が止まる猛吹雪の罠 / Stop Driving: Japan's New Year Storm](https://youtube.com/shorts/ms2e0e7MsQU)
+- 長尺 (じっくり解説): [【知らなきゃ遭難】12/29〜30が最悪…帰省ラッシュを襲う猛吹雪とSA満車・燃料切れの恐怖｜Trapped on Japan's Highways: New Year Storm](https://youtu.be/57gSPBhP1cM)
 
 ---
 ## 📚 熟語学習をブーストするおすすめツール

@@ -140,8 +140,8 @@ From an economic and humanitarian perspective, the crisis compounds severe preex
 ---
 
 ## 📺 【音声解説】
-- Shorts (15秒): [準備中]
-- 長尺 (じっくり解説): [準備中]
+- Shorts (15秒): [【緊急事態】米軍がハバナ攻撃、キューバ国交断絶！日本もレベル3警告へ / US Strikes Havana: Ties Cut](https://youtube.com/shorts/OabAiwTJhq8)
+- 長尺 (じっくり解説): [【緊急速報】米軍がハバナ精密攻撃、キューバ国交断絶！日本もレベル3渡航中止勧告｜US Strikes Havana: Ties Cut](https://youtu.be/RgIv2O93r9g)
 
 ---
 

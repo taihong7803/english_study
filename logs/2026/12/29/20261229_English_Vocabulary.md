@@ -79,8 +79,8 @@ A test ringing of a temple bell is far more than a mechanical check; it is a qui
 
 ---
 ## 📺 【音声解説】
-- Shorts (15秒): [準備中]
-- 長尺 (じっくり解説): [準備中]
+- Shorts (15秒): [【衝撃の伝統】氷点下で青銅が割れる？京都12/27試し撞きの裏側 / Freezing Bronze: Kyoto's Bell Test](https://youtube.com/shorts/mV2spf9KxRo)
+- 長尺 (じっくり解説): [【衝撃の伝統】極寒で70トンの鐘が割れる？京都・除夜の鐘をヒーターで温める驚きの理由｜Why Kyoto Heats a 70-Ton Bell](https://youtu.be/tKbfeQm-XFM)
 ---
 ## 📚 語彙学習をブーストするおすすめツール
 - **Kindle本（執筆中）**: [語源で読み解く英単語図鑑]

@@ -86,8 +86,8 @@ A sharp **valuation** drop rarely tells the whole story by itself. While **slugg
 
 ---
 ## 📺 【音声解説】
-- Shorts (15秒): [準備中]
-- 長尺 (じっくり解説): [準備中]
+-  Shorts (15秒): [【718億円の衝撃】日本郵政が楽天株で巨額損失…英語で読める？ / Japan Post's ¥71.8B Rakuten Loss](https://youtube.com/shorts/wEokKBn11ok)
+- 長尺 (じっくり解説): [【718億円の特損】日本郵政が楽天株で巨額損失…でも純利益3800億円は据え置き？英語ニュースの読み方｜Japan Post's ¥71.8B Rakuten Loss](https://youtu.be/8IU1dKNdQuc)
 ---
 ## 📚 語彙学習をブーストするおすすめツール
 - **Kindle本（執筆中）**: [語源で読み解く英単語図鑑]
