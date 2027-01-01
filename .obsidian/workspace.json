@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "logs/2026/12/27/20261227_English_grammar.md",
+                "file": "logs/2027/01/2027-01-01/20270101_English_News.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "20261227_English_grammar"
+              "title": "20270101_English_News"
             }
           }
         ]
@@ -204,6 +204,7 @@
   },
   "active": "15b819b8102c1c0b",
   "lastOpenFiles": [
+    "logs/2026/12/27/20261227_English_grammar.md",
     "logs/2026/12/28/20261228_English_Vocabulary.md",
     "logs/2026/12/28/20261228_English_Syntax.md",
     "logs/2026/12/28/20261228_English_News.md",
@@ -229,7 +230,6 @@
     "logs/2027/01/2027-01-01/20270101_English_Vocabulary.md",
     "logs/2027/01/2027-01-01/20270101_English_Idioms.md",
     "logs/2027/01/2027-01-01/20270101_English_News.md",
-    "logs/2027/01/2027-01-01/20270101_English_Syntax.md",
     "logs/2027/01/2027-01-01",
     "logs/2027/01",
     "logs/2027",
